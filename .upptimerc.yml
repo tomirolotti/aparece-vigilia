@@ -6,7 +6,7 @@ repo: aparece-vigilia
 # Aviso de caída (siempre activo, no necesita secretos): cuando una web no responde, Upptime abre un issue
 # "🛑 ... is down" y lo asigna acá. GitHub le manda el aviso por mail y por la app de GitHub a cada persona
 # asignada. Cuando la web vuelve, Upptime cierra el issue solo.
-# Aviso extra al correo del proyecto (tunegocioaparece@gmail.com): se prende cargando los secretos de AVISOS.md.
+# Aviso al correo del proyecto (tunegocioaparece@gmail.com): se prende cargando los secretos de AVISOS.md.
 assignees:
   - tomirolotti
 
@@ -14,24 +14,28 @@ assignees:
 sites:
   - name: Prueba (Google)
     url: https://www.google.com.ar
-    # Sacar esta entrada cuando esté publicada la primera web de verdad.
+    # Sacar esta entrada cuando esté publicada la primera web de verdad (y cerrar a mano su issue si quedó uno abierto).
 
-  # ── Listas para cuando se publiquen (sacar el "# " del principio de cada línea del bloque) ──
-  # Web propia de Aparecé y elevá, cuando el dominio esté registrado y apuntado a Cloudflare:
+  ## ── Listas para cuando se publiquen ──
+  ## Para prender una: sacarle el "# " SOLO a las líneas que empiezan con "# -" o "#  " (las de datos).
+  ## Las líneas con "##" son explicaciones y se dejan como están. Si hay dudas, pedírselo a Claude:
+  ## un error de formato acá hace que Vigilia deje de vigilar todas las webs.
+  ##
+  ## Web propia de Aparecé y elevá, cuando el dominio esté registrado y publicado:
   # - name: Aparecé y elevá (web)
   #   url: https://apareceyeleva.com.ar
   #   maxResponseTime: 5000
   #   __dangerous__body_down_if_text_missing: "Aparecé"
-  #
-  # Formulario de pedidos de la web propia (si responde mal, nadie se entera de los pedidos nuevos).
-  # Solo prueba que la función esté viva: un GET devuelve 405, que acá cuenta como "funciona".
+  ##
+  ## Formulario de pedidos de la web propia (si falla, nadie se entera de los pedidos nuevos).
+  ## Solo prueba que la función esté viva: una visita normal devuelve 405, que acá cuenta como "funciona".
   # - name: Aparecé y elevá (formulario)
   #   url: https://apareceyeleva.com.ar/api/pedido
   #   expectedStatusCodes:
   #     - 405
-  #
-  # Prueba del aviso (opcional): una dirección que no existe, para ver llegar el mail una vez.
-  # Prenderla, esperar el aviso (unos 5 a 10 minutos) y volver a comentarla.
+  ##
+  ## Prueba del aviso (opcional): una dirección que no existe, para ver llegar el aviso una vez.
+  ## Ver "Probar que el aviso llega" en AVISOS.md (al terminar hay que cerrar el issue a mano).
   # - name: Prueba de aviso (borrar)
   #   url: https://apareceyeleva-prueba-de-aviso.pages.dev
 
