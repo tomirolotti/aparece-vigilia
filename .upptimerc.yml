@@ -1,6 +1,12 @@
-# Configuración de Upptime ("Vigilia") para Aparece. Va como .upptimerc.yml en el repo tomirolotti/aparece-vigilia.
+# Configuración de Upptime ("Vigilia") para Aparecé. Va como .upptimerc.yml en el repo tomirolotti/aparece-vigilia.
 owner: tomirolotti
 repo: aparece-vigilia
+
+# Aviso de caída: cuando una web no responde, Upptime abre un issue "🛑 ... is down" y lo asigna acá.
+# GitHub le manda el aviso por mail (y por la app de GitHub) a cada persona asignada. Cuando la web vuelve,
+# Upptime cierra el issue solo. Revisar en github.com/settings/notifications que "Email" esté activo.
+assignees:
+  - tomirolotti
 
 # Una entrada por web de cliente. Se agregan a medida que publicamos webs.
 sites:
@@ -10,9 +16,9 @@ sites:
 
 status-website:
   baseUrl: /aparece-vigilia
-  name: Aparece · Estado de las webs
+  name: Aparecé · Estado de las webs
   introTitle: "Estado de las webs de nuestros clientes"
-  introMessage: Si una web se cae, Aparece recibe un aviso y la revisa.
+  introMessage: Si una web se cae, Aparecé recibe un aviso y la revisa.
   navbar:
     - title: Estado
       href: /
